@@ -1,0 +1,2 @@
+n=5: 960 variables, 23328 cycle clauses
+n=5: UNSAT (every such network has a fixed point) in 317.5 s

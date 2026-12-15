@@ -1,0 +1,1 @@
+n=10, 4 sinks: 783020 columns from my generator | {'UNSAT': 783020} | cycle cuts 332270 | 774 s (1.0 ms per column)

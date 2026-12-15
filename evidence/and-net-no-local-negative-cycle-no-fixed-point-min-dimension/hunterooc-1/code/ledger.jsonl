@@ -1,0 +1,23 @@
+{"event": "control_cyclefinder", "agree": 4000, "of": 4000, "with_cycle": 3004, "ts": 1797337505.7144985}
+{"event": "control_cyclefinder", "agree": 4000, "of": 4000, "with_cycle": 3004, "ts": 1797337515.1121066}
+{"event": "control_ruet_cgtest", "result": "SAT", "cuts": 0, "sec": 0.004, "model_eq_true_delta": false, "sinks": [8, 9, 10, 11], "k": 8, "ts": 1797337515.1179574}
+{"event": "control_ruet_mutations", "count": 66, "res": {"SAT": 0, "UNSAT": 66}, "sec": 0.94, "ts": 1797337516.061259}
+{"event": "control_candidate_ruet", "result": "retained", "ts": 1797337516.2609968}
+{"event": "control_format", "candidate_ruet_degrees": [4, 4, 4, 4, 4, 4, 4, 4, 7, 7, 7, 7], "fable_adj_degrees": [4, 4, 4, 4, 4, 4, 4, 4, 7, 7, 7, 7], "ts": 1797337516.26119}
+{"event": "gen_done", "n": 11, "m": 4, "columns": 763331, "sec": 6.9, "file": "/home/ubuntu/and-net-verify2/cols_11_4.npy", "ts": 1797337525.9241405}
+{"event": "sample", "n": 11, "m": 4, "count": 3000, "scalar_sec": 0.18, "scalar_surv": 0, "fable_sec": 5.81, "fable_surv": 0, "scalar_ms_per_col": 0.06, "fable_ms_per_col": 1.936, "ts": 1797337532.0996153}
+{"event": "gen_done", "n": 11, "m": 5, "columns": 9464061, "sec": 25.2, "file": "/home/ubuntu/and-net-verify2/cols_11_5.npy", "ts": 1797337563.327622}
+{"event": "sample", "n": 11, "m": 5, "count": 3000, "scalar_sec": 0.15, "scalar_surv": 0, "fable_sec": 6.35, "fable_surv": 0, "scalar_ms_per_col": 0.051, "fable_ms_per_col": 2.116, "ts": 1797337570.02937}
+{"event": "run_done", "mode": "scalar", "n": 11, "m": 4, "part": 0, "parts": 1, "columns": 763331, "survivors": 0, "sec": 225.0, "ts": 1797337795.3217661}
+{"event": "run_done", "mode": "fable", "n": 11, "m": 4, "part": 0, "parts": 2, "columns": 381665, "survivors": 0, "sec": 1613.0, "ts": 1797339183.3774593}
+{"event": "run_done", "mode": "fable", "n": 11, "m": 4, "part": 1, "parts": 2, "columns": 381666, "survivors": 0, "sec": 1635.9, "ts": 1797339206.2943344}
+{"event": "run_done", "mode": "scalar", "n": 11, "m": 5, "part": 0, "parts": 2, "columns": 4732030, "survivors": 0, "sec": 1719.0, "ts": 1797339289.301521}
+{"event": "run_done", "mode": "scalar", "n": 11, "m": 5, "part": 1, "parts": 2, "columns": 4732031, "survivors": 0, "sec": 3478.2, "ts": 1797341048.5603206}
+{"event": "run_done", "mode": "fable", "n": 11, "m": 5, "part": 0, "parts": 8, "columns": 1183007, "survivors": 0, "sec": 4418.9, "ts": 1797341989.1376595}
+{"event": "run_done", "mode": "fable", "n": 11, "m": 5, "part": 1, "parts": 8, "columns": 1183008, "survivors": 0, "sec": 5640.9, "ts": 1797343436.4363163}
+{"event": "run_done", "mode": "fable", "n": 11, "m": 5, "part": 2, "parts": 8, "columns": 1183007, "survivors": 0, "sec": 6015.0, "ts": 1797345198.6472735}
+{"event": "run_done", "mode": "fable", "n": 11, "m": 5, "part": 4, "parts": 8, "columns": 1183008, "survivors": 0, "sec": 7199.9, "ts": 1797346489.4374363}
+{"event": "run_done", "mode": "fable", "n": 11, "m": 5, "part": 3, "parts": 8, "columns": 1183008, "survivors": 0, "sec": 9356.5, "ts": 1797348562.9414456}
+{"event": "run_done", "mode": "fable", "n": 11, "m": 5, "part": 5, "parts": 8, "columns": 1183007, "survivors": 0, "sec": 8031.9, "ts": 1797349080.6377232}
+{"event": "run_done", "mode": "fable", "n": 11, "m": 5, "part": 6, "parts": 8, "columns": 1183008, "survivors": 0, "sec": 13770.3, "ts": 1797355759.626161}
+{"event": "run_done", "mode": "fable", "n": 11, "m": 5, "part": 7, "parts": 8, "columns": 1183008, "survivors": 0, "sec": 12747.9, "ts": 1797356184.6264021}
